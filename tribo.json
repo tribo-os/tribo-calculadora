@@ -1,0 +1,18 @@
+{
+  "nome": "Tribo Calculadora Pro",
+  "versao": "1.0.0",
+  "categoria": "Produtividade",
+  "descricao": "Calculadora avançada no estilo do Tribo OS: Científica, Conversão Inteligente de Unidades (estilo Numbat), Programador (HEX/BIN/Bitwise) e Gráfica 2D.",
+  "licenca": "MIT",
+  "schema": 1,
+  "uuid": "42d5ec6d-4b7e-57bc-b117-20e2b57f3703",
+  "id": "tribo-os--42d5ec6d4b7e57bcb11720e2b57f3703",
+  "icone": "icon.svg",
+  "entrada": "index.html",
+  "tipo": "web",
+  "modulo": null,
+  "servicos": [],
+  "dependencias": [],
+  "permissoes": [],
+  "mimeTypes": []
+}
